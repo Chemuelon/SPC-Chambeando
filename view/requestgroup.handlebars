@@ -1,0 +1,80 @@
+<html lang="en">
+	<style>
+		main{
+			width: 100%;
+			background-color: #f2f2f2;
+			display: flex;
+			align-items: center;
+			flex-direction: column;
+			height: 100%;
+		}
+		.header{
+			width: 700px;
+			height: 100px;
+			background-color: #3385C3;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			
+		}
+		.header img{
+			height: 100px;
+		}
+		.container{
+			width: 700px;
+			background-color: #fff;
+			box-sizing: border-box;
+
+		}
+		.content{
+			width: 100%;
+			height: 100%;
+		}
+		.content h1{
+			font-size: 24px;
+			font-weight: 600;
+			color: #e85817;
+			margin-bottom: 0px;
+
+		}
+		.content p{
+			font-size: 16px;
+			font-weight: 400;	
+			color: #000;
+			margin: 10px 0px;
+		}
+		.content a{
+			color: #3385C3;
+			text-decoration: underline;
+		}
+		.content p strong{
+			font-weight: 600;
+		}
+	</style>
+	<main>
+		<header>
+			<div class="header">
+			<img src="https://chambeando-files-bucket.s3.amazonaws.com/thumbnail/logo.png" alt="logo" />
+			</div>
+		</header> 
+		<div class="container">
+			<div class="content">
+			<h1>¡Hola {{admin_name}} {{admin_last_name}}!</h1>
+			<div class="text">
+				<p>
+					<strong>{{user_name}} {{user_last_name}}</strong> quiere unirse a tu grupo <strong>{{ group_name }}</strong> en Chambeando.
+				</p>
+				<p>
+					<a href={{admin_request_group_link}} target="_blank">Haz clic aquí</a> para aceptar o rechazar la solicitud.
+				</p>
+				<p>
+					Si no puedes hacer clic en el enlace, copia y pega el siguiente enlace en tu navegador: <a href={{admin_request_group_link}}>{{admin_request_group_link}}</a>
+				</p>
+				<p>
+					¡Gracias!
+				</p>
+			</div>
+			</div>
+		</div>
+	</main>
+</html>
